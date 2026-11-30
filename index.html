@@ -694,8 +694,8 @@
       mercado local). Solo posiciones con precio en dólares; si un cultivo no tiene
       ofertas abiertas, dejar forwards: []. Actualizar FUENTE_FORWARDS.
    Fuentes: contado = Cámara Arbitral de Cereales (BCR),
-   www.cac.bcr.com.ar/es/precios-de-pizarra — pizarra del 25-nov-2026
-   (TC BNA comprador $1.595,00).
+   www.cac.bcr.com.ar/es/precios-de-pizarra — pizarra del 26-nov-2026
+   (TC BNA comprador $1.592,50).
    Futuros = A3 Mercados (Matba-Rofex), precios de ajuste del cierre del 24-nov-2026.
    Calendario: rangos GENERALES para Argentina (AgroSpray, Infoagro, Climate
    FieldView). No encontré fechas por zona en fuentes públicas: la app le
@@ -704,8 +704,8 @@
    del 25-nov-2026. Girasol: pizarra ESTIMATIVA (E) y el futuro de A3 casi sin
    operaciones: la referencia de cosecha nueva es el forward.
    ===================================================================== */
-const ACTUALIZADO = "26 de noviembre de 2026 — contado: pizarra CAC-BCR del 25-nov (girasol con valor estimativo); futuros: A3 Mercados (Matba-Rofex), cierre del 24-nov (futuros sin dato nuevo); forwards: mercado físico de Rosario (BCR) del 25-nov; FOB oficial del 24-nov; Bahía Blanca y Quequén: pizarra del 24-nov.";
-const FECHA_DATOS = "2026-11-25";   // fecha de la pizarra (mes de referencia del calendario)
+const ACTUALIZADO = "30 de noviembre de 2026 — contado: pizarra CAC-BCR del 26-nov (girasol con valor estimativo); futuros: A3 Mercados (Matba-Rofex), cierre del 24-nov (futuros sin dato nuevo); forwards: mercado físico de Rosario (BCR) del 25-nov (forwards sin dato nuevo); quién compra: boletín BCR del 24-nov (sin dato nuevo); FOB oficial del 24-nov (sin dato nuevo); Bahía Blanca y Quequén: pizarra del 24-nov (sin dato nuevo).";
+const FECHA_DATOS = "2026-11-26";   // fecha de la pizarra (mes de referencia del calendario)
 const FUENTE_FUTUROS = "A3, cierre 24-nov-2026";
 const FUENTE_FORWARDS = "BCR, mercado físico de Rosario, 25-nov-2026";
 const MAX_MESES = 12;               // no se muestran futuros a más de 12 meses
@@ -716,11 +716,11 @@ const MERCADO = {
   soja: {
     nombre: "Soja",
     estimativo: false,
-    historico: [ { f: "2026-10-26", usd: 362.27 }, { f: "2026-10-27", usd: 359.71 }, { f: "2026-10-29", usd: 357.52 }, { f: "2026-10-30", usd: 356.72 }, { f: "2026-11-02", usd: 352.75 }, { f: "2026-11-03", usd: 350.52 }, { f: "2026-11-05", usd: 348.19 }, { f: "2026-11-12", usd: 351.45 }, { f: "2026-11-13", usd: 355.16 }, { f: "2026-11-16", usd: 353.44 }, { f: "2026-11-17", usd: 356.45 }, { f: "2026-11-18", usd: 354.72 }, { f: "2026-11-19", usd: 353.47 }, { f: "2026-11-20", usd: 356.46 }, { f: "2026-11-24", usd: 359.85 }, { f: "2026-11-25", usd: 360.31 } ],
-    anio_anterior_usd: 339.61,
-    anio_anterior_fecha: "2025-11-25",
+    historico: [ { f: "2026-10-27", usd: 359.71 }, { f: "2026-10-29", usd: 357.52 }, { f: "2026-10-30", usd: 356.72 }, { f: "2026-11-02", usd: 352.75 }, { f: "2026-11-03", usd: 350.52 }, { f: "2026-11-05", usd: 348.19 }, { f: "2026-11-12", usd: 351.45 }, { f: "2026-11-13", usd: 355.16 }, { f: "2026-11-16", usd: 353.44 }, { f: "2026-11-17", usd: 356.45 }, { f: "2026-11-18", usd: 354.72 }, { f: "2026-11-19", usd: 353.47 }, { f: "2026-11-20", usd: 356.46 }, { f: "2026-11-24", usd: 359.85 }, { f: "2026-11-25", usd: 360.31 }, { f: "2026-11-26", usd: 357.93 } ],
+    anio_anterior_usd: 345.18,
+    anio_anterior_fecha: "2025-11-26",
     anio_anterior_nota: "",
-    contado_fuente: "CAC-BCR, pizarra 25-nov-2026",
+    contado_fuente: "CAC-BCR, pizarra 26-nov-2026",
     futuros: [
       { posicion: "ene-27", usd: 361.4 }, { posicion: "abr-27", usd: 328 }, { posicion: "may-27", usd: 343.8 },
       { posicion: "jul-27", usd: 353.5 }, { posicion: "sep-27", usd: 358.4 }, { posicion: "nov-27", usd: 364 },
@@ -736,11 +736,11 @@ const MERCADO = {
   maiz: {
     nombre: "Maíz",
     estimativo: false,
-    historico: [ { f: "2026-10-26", usd: 183.42 }, { f: "2026-10-27", usd: 183.45 }, { f: "2026-10-29", usd: 180 }, { f: "2026-10-30", usd: 179.21 }, { f: "2026-11-02", usd: 178.98 }, { f: "2026-11-03", usd: 177 }, { f: "2026-11-05", usd: 178.98 }, { f: "2026-11-12", usd: 179.50 }, { f: "2026-11-13", usd: 175.50 }, { f: "2026-11-16", usd: 176.01 }, { f: "2026-11-17", usd: 174.01 }, { f: "2026-11-18", usd: 174.78 }, { f: "2026-11-19", usd: 174.81 }, { f: "2026-11-20", usd: 172.00 }, { f: "2026-11-24", usd: 172.00 }, { f: "2026-11-25", usd: 169.91 } ],
-    anio_anterior_usd: 184.43,
-    anio_anterior_fecha: "2025-11-25",
+    historico: [ { f: "2026-10-27", usd: 183.45 }, { f: "2026-10-29", usd: 180 }, { f: "2026-10-30", usd: 179.21 }, { f: "2026-11-02", usd: 178.98 }, { f: "2026-11-03", usd: 177 }, { f: "2026-11-05", usd: 178.98 }, { f: "2026-11-12", usd: 179.50 }, { f: "2026-11-13", usd: 175.50 }, { f: "2026-11-16", usd: 176.01 }, { f: "2026-11-17", usd: 174.01 }, { f: "2026-11-18", usd: 174.78 }, { f: "2026-11-19", usd: 174.81 }, { f: "2026-11-20", usd: 172.00 }, { f: "2026-11-24", usd: 172.00 }, { f: "2026-11-25", usd: 169.91 }, { f: "2026-11-26", usd: 170.00 } ],
+    anio_anterior_usd: 189.44,
+    anio_anterior_fecha: "2025-11-26",
     anio_anterior_nota: "",
-    contado_fuente: "CAC-BCR, pizarra 25-nov-2026",
+    contado_fuente: "CAC-BCR, pizarra 26-nov-2026",
     futuros: [
       { posicion: "dic-26", usd: 180.5 }, { posicion: "ene-27", usd: 185 }, { posicion: "feb-27", usd: 184 },
       { posicion: "mar-27", usd: 185 }, { posicion: "abr-27", usd: 186.5 }, { posicion: "jul-27", usd: 188.1 },
@@ -762,11 +762,11 @@ const MERCADO = {
   trigo: {
     nombre: "Trigo",
     estimativo: false,
-    historico: [ { f: "2026-10-26", usd: 212.79 }, { f: "2026-10-27", usd: 211.25 }, { f: "2026-10-29", usd: 203.27 }, { f: "2026-10-30", usd: 204.92 }, { f: "2026-11-02", usd: 205 }, { f: "2026-11-03", usd: 204.93 }, { f: "2026-11-05", usd: 206.00 }, { f: "2026-11-12", usd: 188.02 }, { f: "2026-11-13", usd: 185.08 }, { f: "2026-11-16", usd: 185.00 }, { f: "2026-11-17", usd: 185.00 }, { f: "2026-11-18", usd: 185.00 }, { f: "2026-11-19", usd: 189.00 }, { f: "2026-11-20", usd: 190.00 }, { f: "2026-11-24", usd: 185.00 }, { f: "2026-11-25", usd: 189.97 } ],
-    anio_anterior_usd: 162.18,
-    anio_anterior_fecha: "2025-11-25",
+    historico: [ { f: "2026-10-27", usd: 211.25 }, { f: "2026-10-29", usd: 203.27 }, { f: "2026-10-30", usd: 204.92 }, { f: "2026-11-02", usd: 205 }, { f: "2026-11-03", usd: 204.93 }, { f: "2026-11-05", usd: 206.00 }, { f: "2026-11-12", usd: 188.02 }, { f: "2026-11-13", usd: 185.08 }, { f: "2026-11-16", usd: 185.00 }, { f: "2026-11-17", usd: 185.00 }, { f: "2026-11-18", usd: 185.00 }, { f: "2026-11-19", usd: 189.00 }, { f: "2026-11-20", usd: 190.00 }, { f: "2026-11-24", usd: 185.00 }, { f: "2026-11-25", usd: 189.97 }, { f: "2026-11-26", usd: 186.50 } ],
+    anio_anterior_usd: 160.58,
+    anio_anterior_fecha: "2025-11-26",
     anio_anterior_nota: "",
-    contado_fuente: "CAC-BCR, pizarra 25-nov-2026",
+    contado_fuente: "CAC-BCR, pizarra 26-nov-2026",
     futuros: [
       { posicion: "dic-26", usd: 195 }, { posicion: "ene-27", usd: 207.5 }, { posicion: "mar-27", usd: 214 },
       { posicion: "jul-27", usd: 219.5 },
@@ -785,11 +785,11 @@ const MERCADO = {
   girasol: {
     nombre: "Girasol",
     estimativo: true,
-    historico: [ { f: "2026-10-26", usd: 530 }, { f: "2026-10-27", usd: 530 }, { f: "2026-10-29", usd: 530 }, { f: "2026-10-30", usd: 530 }, { f: "2026-11-02", usd: 520.01 }, { f: "2026-11-03", usd: 515 }, { f: "2026-11-05", usd: 505 }, { f: "2026-11-12", usd: 490.00 }, { f: "2026-11-13", usd: 488.76 }, { f: "2026-11-16", usd: 486.38 }, { f: "2026-11-17", usd: 480.23 }, { f: "2026-11-18", usd: 480.00 }, { f: "2026-11-19", usd: 480.00 }, { f: "2026-11-20", usd: 480.00 }, { f: "2026-11-24", usd: 480.00 }, { f: "2026-11-25", usd: 480.00 } ],
+    historico: [ { f: "2026-10-27", usd: 530 }, { f: "2026-10-29", usd: 530 }, { f: "2026-10-30", usd: 530 }, { f: "2026-11-02", usd: 520.01 }, { f: "2026-11-03", usd: 515 }, { f: "2026-11-05", usd: 505 }, { f: "2026-11-12", usd: 490.00 }, { f: "2026-11-13", usd: 488.76 }, { f: "2026-11-16", usd: 486.38 }, { f: "2026-11-17", usd: 480.23 }, { f: "2026-11-18", usd: 480.00 }, { f: "2026-11-19", usd: 480.00 }, { f: "2026-11-20", usd: 480.00 }, { f: "2026-11-24", usd: 480.00 }, { f: "2026-11-25", usd: 480.00 }, { f: "2026-11-26", usd: 470.00 } ],
     anio_anterior_usd: null,
     anio_anterior_fecha: null,
     anio_anterior_nota: "",
-    contado_fuente: "CAC-BCR, pizarra 25-nov-2026",
+    contado_fuente: "CAC-BCR, pizarra 26-nov-2026",
     futuros: [],    // A3 tiene contrato de girasol pero casi sin operaciones: sin ajuste útil
     ref_nueva: null,
     forwards: [
@@ -813,7 +813,7 @@ const OTROS_PUERTOS = {
     girasol: { bahia: null, quequen: null },
   },
 };
-const TC_BNA = 1595.00;   // dólar BNA comprador que usa la pizarra CAC del día (para pasar el flete de $ a US$)
+const TC_BNA = 1592.50;   // dólar BNA comprador que usa la pizarra CAC del día (para pasar el flete de $ a US$)
 
 /* Capacidad de pago de la exportación: FOB oficial (Secretaría de Agricultura,
    www.magyp.gob.ar/mercadosagropecuarios/precios.php) menos retenciones.
@@ -879,21 +879,21 @@ const COMPRADORES = {
 /* Lo que mueve el mercado: resumen semanal de hechos del mundo (máx. 5 líneas cortas).
    Cada línea: bandera, texto de una oración y fuente con fecha. Solo hechos con cifra y fuente. */
 const MUNDO = {
-  fecha: "2026-11-23",
+  fecha: "2026-11-30",
   items: [
-    { pais: "🇺🇸", texto: "EE.UU. ya levantó el 96% de la soja y el 88% del maíz; el USDA le recortó 3,6 Mt a la cosecha de maíz (403,7 Mt) y deja las existencias de soja en 8,2 Mt, las más bajas en cuatro campañas.", fuente: "USDA vía Agrositio, 20-nov" },
-    { pais: "🇨🇳", texto: "La soja americana en viaje a China para los próximos 30 días bajó de 6 a 4,7 Mt en dos semanas, sin anuncios nuevos de compra.", fuente: "datos de embarques vía Agrositio, 20-nov" },
-    { pais: "🇧🇷", texto: "Brasil ya sembró el 75% de 49,3 Mha de soja (el promedio es 71%) y apunta a 181,6 Mt; de trigo cosecharía 5,3 Mt, un tercio menos, y tendría que importar 8,9 Mt.", fuente: "Conab vía Agrositio, 20-nov" },
-    { pais: "🇦🇷", texto: "Siembra adelantada: la soja de primera va 30,4% (16 puntos sobre el promedio), el maíz 51,5% y el girasol 92,1%, con 99% de la soja en buena humedad.", fuente: "Bolsa de Cereales de Bs. As. vía Agrositio, 19-nov" },
-    { pais: "🇦🇷", texto: "Trigo: ya se cosechó el 16,7% con 23,9 qq/ha de promedio y se esperan 23,4 Mt; en la zona núcleo los primeros lotes rinden cerca de 60 qq/ha.", fuente: "Bolsa de Cereales de Bs. As. y BCR vía Agrositio, 19-nov" },
+    { pais: "🇨🇳", texto: "China volvió a comprar soja de EE.UU.: el USDA informó una venta nueva de 132.000 t para entregar en la campaña 2026/27.", fuente: "USDA vía Agrositio, 26-nov" },
+    { pais: "🇧🇷", texto: "Brasil lleva sembrado el 75% de sus 49,3 Mha de soja y apunta a 181,6 Mt, mientras su trigo cae a 5,3 Mt, un 33% menos que el año pasado.", fuente: "Conab vía Infocampo, 24-nov" },
+    { pais: "🇦🇷", texto: "La siembra sigue adelantada: soja 39,7% de 17 Mha (3 puntos sobre el promedio), maíz 52,7% de 8,4 Mha y girasol 94,7% de 3,1 Mha, con rindes de 17 a 20 qq/ha en el girasol del NEA.", fuente: "Bolsa de Cereales de Bs. As. vía Agrositio, 26-nov" },
+    { pais: "🇦🇷", texto: "Trigo: va cosechado el 24,9% con 29,1 qq/ha de promedio y lotes de 30 a 60 qq/ha en el centro; la Secretaría de Agricultura estima la cosecha en 24,7 Mt, la segunda más grande de la historia.", fuente: "Bolsa de Cereales de Bs. As. vía Agrositio, 26-nov; SAGyP vía Infocampo, 23-nov" },
+    { pais: "🇦🇷", texto: "Noviembre cierra seco y caluroso: en gran parte de Buenos Aires, La Pampa, Entre Ríos y el este de Santa Fe llovió hasta 50% menos de lo normal y la humedad del suelo viene bajando.", fuente: "CCA vía Agrositio, 26-nov" },
   ],
   /* Lectura de esas noticias para cada cultivo (la usa el motor cuando la mercadería
      está en el campo). dir: "bajista" | "alcista" | "neutral". porque: una oración corta. */
   sesgo: {
-    soja:  { dir: "bajista", porque: "Brasil y Argentina siembran adelantados y con buena humedad, y los envíos de EE.UU. a China se enfrían, aunque el USDA ve stocks americanos ajustados" },
-    maiz:  { dir: "neutral", porque: "el USDA achicó la cosecha de EE.UU., pero la siembra argentina ya pasó la mitad sin problemas" },
-    trigo: { dir: "neutral", porque: "Brasil va a tener que importar casi 9 Mt, pero la cosecha argentina de 23,4 Mt ya está entrando con buenos rindes" },
-    girasol: { dir: "neutral", porque: "la siembra está casi terminada y esta semana no hubo datos nuevos de precio ni de demanda para el girasol" },
+    soja:  { dir: "neutral", porque: "China volvió a comprar soja americana y noviembre cerró seco en la zona núcleo, pero Brasil va por 181,6 Mt y la siembra argentina sigue adelantada" },
+    maiz:  { dir: "neutral", porque: "la siembra argentina va adelantada, pero noviembre cerró con hasta 50% menos de lluvia y calor en buena parte de la región pampeana" },
+    trigo: { dir: "bajista", porque: "la cosecha argentina viene grande (24,7 Mt según la Secretaría de Agricultura) y con buenos rindes en el centro, aunque Brasil cosecha un tercio menos" },
+    girasol: { dir: "bajista", porque: "la siembra ya cubre el 94,7% de un área de 3,1 Mha y en el NEA empieza a cosecharse con 17 a 20 qq/ha" },
   },
 };
 
