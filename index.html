@@ -696,18 +696,18 @@
    Fuentes: contado = Cámara Arbitral de Cereales (BCR),
    www.cac.bcr.com.ar/es/precios-de-pizarra — pizarra del 3-dic-2026
    (TC BNA comprador $1.609,00).
-   Futuros = A3 Mercados (Matba-Rofex), precios de ajuste del cierre del 3-dic-2026.
+   Futuros = A3 Mercados (Matba-Rofex), precios de ajuste del cierre del 4-dic-2026.
    Calendario: rangos GENERALES para Argentina (AgroSpray, Infoagro, Climate
    FieldView). No encontré fechas por zona en fuentes públicas: la app le
    pregunta al productor cuándo espera cosechar.
    Forwards = ofertas abiertas del mercado físico de Rosario (BCR)
-   del 3-dic-2026. Girasol: pizarra ESTIMATIVA (E) y el futuro de A3 casi sin
+   del 4-dic-2026. Girasol: pizarra ESTIMATIVA (E) y el futuro de A3 casi sin
    operaciones: la referencia de cosecha nueva es el forward.
    ===================================================================== */
-const ACTUALIZADO = "4 de diciembre de 2026 — contado: pizarra CAC-BCR del 3-dic (girasol con valor estimativo); futuros: A3 Mercados (Matba-Rofex), cierre del 3-dic; forwards: mercado físico de Rosario (BCR) del 3-dic; quién compra: boletín BCR del 3-dic; FOB oficial del 3-dic; Bahía Blanca y Quequén: pizarra del 2-dic.";
+const ACTUALIZADO = "7 de diciembre de 2026 — contado: pizarra CAC-BCR del 3-dic, la última publicada (girasol con valor estimativo); futuros: A3 Mercados (Matba-Rofex), cierre del 4-dic; forwards: mercado físico de Rosario (BCR) del 4-dic; quién compra: boletín BCR del 4-dic; FOB oficial del 4-dic; Bahía Blanca y Quequén: pizarra del 3-dic.";
 const FECHA_DATOS = "2026-12-03";   // fecha de la pizarra (mes de referencia del calendario)
-const FUENTE_FUTUROS = "A3, cierre 3-dic-2026";
-const FUENTE_FORWARDS = "BCR, mercado físico de Rosario, 3-dic-2026";
+const FUENTE_FUTUROS = "A3, cierre 4-dic-2026";
+const FUENTE_FORWARDS = "BCR, mercado físico de Rosario, 4-dic-2026";
 const MAX_MESES = 12;               // no se muestran futuros a más de 12 meses
 
 const WASDE = "El USDA publica el informe WASDE todos los meses, alrededor del día 10, y puede mover el precio.";
@@ -722,15 +722,17 @@ const MERCADO = {
     anio_anterior_nota: "",
     contado_fuente: "CAC-BCR, pizarra 3-dic-2026",
     futuros: [
-      { posicion: "dic-26", usd: 358.5 }, { posicion: "ene-27", usd: 359.6 }, { posicion: "abr-27", usd: 328 },
-      { posicion: "may-27", usd: 346 }, { posicion: "jul-27", usd: 355.8 }, { posicion: "sep-27", usd: 361 },
-      { posicion: "nov-27", usd: 367 },
+      { posicion: "dic-26", usd: 358 }, { posicion: "ene-27", usd: 359 }, { posicion: "abr-27", usd: 328 },
+      { posicion: "may-27", usd: 344 }, { posicion: "jul-27", usd: 353.3 }, { posicion: "sep-27", usd: 358.2 },
+      { posicion: "nov-27", usd: 366 },
     ],
     ref_nueva: "may-27",
-    forwards: [],   // 3-dic: sin ofertas en US$ por mes (solo entrega 15-dic a 15-ene US$ 359); en pesos: disponible y contractual $575.000, 15-dic a 15-ene $577.500, fijaciones $580.000
+    forwards: [
+      { posicion: "ene-27", usd: 356 },
+    ],   // 4-dic: en US$ solo enero; en pesos: disponible, contractual, fijaciones, dic/ene y enero $575.000
     futuros_hist: {
-      "may-27": [ { f: "2026-10-05", usd: 356.8 }, { f: "2026-10-07", usd: 359.2 }, { f: "2026-10-08", usd: 358.8 }, { f: "2026-10-13", usd: 358.8 }, { f: "2026-10-14", usd: 358.1 }, { f: "2026-10-16", usd: 355 }, { f: "2026-10-20", usd: 353.3 }, { f: "2026-10-22", usd: 353.8 }, { f: "2026-10-23", usd: 355.8 }, { f: "2026-11-05", usd: 339 }, { f: "2026-11-11", usd: 345.5 }, { f: "2026-11-16", usd: 344.7 }, { f: "2026-11-18", usd: 340.5 }, { f: "2026-11-20", usd: 342.5 }, { f: "2026-11-24", usd: 343.8 }, { f: "2026-11-27", usd: 346.9 }, { f: "2026-12-01", usd: 346 }, { f: "2026-12-02", usd: 347 }, { f: "2026-12-03", usd: 346 } ],
-      "jul-27": [ { f: "2026-10-05", usd: 363.4 }, { f: "2026-10-07", usd: 366.3 }, { f: "2026-10-08", usd: 366.2 }, { f: "2026-10-13", usd: 366.5 }, { f: "2026-10-14", usd: 366 }, { f: "2026-10-16", usd: 362.5 }, { f: "2026-10-20", usd: 360.6 }, { f: "2026-10-22", usd: 361.3 }, { f: "2026-10-23", usd: 363.5 }, { f: "2026-11-05", usd: 348.7 }, { f: "2026-11-11", usd: 355 }, { f: "2026-11-16", usd: 354.4 }, { f: "2026-11-18", usd: 350.5 }, { f: "2026-11-20", usd: 352.5 }, { f: "2026-11-24", usd: 353.5 }, { f: "2026-11-27", usd: 356.9 }, { f: "2026-12-01", usd: 356.5 }, { f: "2026-12-02", usd: 356.6 }, { f: "2026-12-03", usd: 355.8 } ],
+      "may-27": [ { f: "2026-10-05", usd: 356.8 }, { f: "2026-10-07", usd: 359.2 }, { f: "2026-10-08", usd: 358.8 }, { f: "2026-10-13", usd: 358.8 }, { f: "2026-10-14", usd: 358.1 }, { f: "2026-10-16", usd: 355 }, { f: "2026-10-20", usd: 353.3 }, { f: "2026-10-22", usd: 353.8 }, { f: "2026-10-23", usd: 355.8 }, { f: "2026-11-05", usd: 339 }, { f: "2026-11-11", usd: 345.5 }, { f: "2026-11-16", usd: 344.7 }, { f: "2026-11-18", usd: 340.5 }, { f: "2026-11-20", usd: 342.5 }, { f: "2026-11-24", usd: 343.8 }, { f: "2026-11-27", usd: 346.9 }, { f: "2026-12-01", usd: 346 }, { f: "2026-12-02", usd: 347 }, { f: "2026-12-03", usd: 346 }, { f: "2026-12-04", usd: 344 } ],
+      "jul-27": [ { f: "2026-10-05", usd: 363.4 }, { f: "2026-10-07", usd: 366.3 }, { f: "2026-10-08", usd: 366.2 }, { f: "2026-10-13", usd: 366.5 }, { f: "2026-10-14", usd: 366 }, { f: "2026-10-16", usd: 362.5 }, { f: "2026-10-20", usd: 360.6 }, { f: "2026-10-22", usd: 361.3 }, { f: "2026-10-23", usd: 363.5 }, { f: "2026-11-05", usd: 348.7 }, { f: "2026-11-11", usd: 355 }, { f: "2026-11-16", usd: 354.4 }, { f: "2026-11-18", usd: 350.5 }, { f: "2026-11-20", usd: 352.5 }, { f: "2026-11-24", usd: 353.5 }, { f: "2026-11-27", usd: 356.9 }, { f: "2026-12-01", usd: 356.5 }, { f: "2026-12-02", usd: 356.6 }, { f: "2026-12-03", usd: 355.8 }, { f: "2026-12-04", usd: 353.3 } ],
     },
     evento_proximo: WASDE,
   },
@@ -743,20 +745,20 @@ const MERCADO = {
     anio_anterior_nota: "",
     contado_fuente: "CAC-BCR, pizarra 3-dic-2026",
     futuros: [
-      { posicion: "dic-26", usd: 184.8 }, { posicion: "ene-27", usd: 186 }, { posicion: "feb-27", usd: 187 },
-      { posicion: "mar-27", usd: 186 }, { posicion: "abr-27", usd: 187.9 }, { posicion: "jul-27", usd: 188.7 },
-      { posicion: "sep-27", usd: 193 }, { posicion: "dic-27", usd: 199.5 },
+      { posicion: "dic-26", usd: 185.8 }, { posicion: "ene-27", usd: 187.5 }, { posicion: "feb-27", usd: 187 },
+      { posicion: "mar-27", usd: 186 }, { posicion: "abr-27", usd: 188.7 }, { posicion: "jul-27", usd: 189.6 },
+      { posicion: "sep-27", usd: 194 }, { posicion: "dic-27", usd: 198.8 },
     ],
     ref_nueva: "abr-27",
     forwards: [
-      { posicion: "ene-27", usd: 180 }, { posicion: "feb-27", usd: 180 }, { posicion: "mar-27", usd: 180 },
-      { posicion: "abr-27", usd: 180 }, { posicion: "may-27", usd: 178 }, { posicion: "jun-27", usd: 177 },
-      { posicion: "jul-27", usd: 175 },
+      { posicion: "dic-26", usd: 178 }, { posicion: "ene-27", usd: 180 }, { posicion: "feb-27", usd: 183 },
+      { posicion: "mar-27", usd: 180 }, { posicion: "abr-27", usd: 180 }, { posicion: "may-27", usd: 178 },
+      { posicion: "jun-27", usd: 177 }, { posicion: "jul-27", usd: 175 },
     ],
     futuros_hist: {
-      "abr-27": [ { f: "2026-10-05", usd: 201.9 }, { f: "2026-10-07", usd: 203.1 }, { f: "2026-10-13", usd: 198 }, { f: "2026-10-14", usd: 198 }, { f: "2026-10-16", usd: 196.4 }, { f: "2026-10-20", usd: 194.5 }, { f: "2026-10-22", usd: 193.4 }, { f: "2026-10-23", usd: 193.2 }, { f: "2026-11-05", usd: 187 }, { f: "2026-11-11", usd: 188.3 }, { f: "2026-11-16", usd: 189.1 }, { f: "2026-11-18", usd: 185.5 }, { f: "2026-11-20", usd: 185.9 }, { f: "2026-11-24", usd: 186.5 }, { f: "2026-11-27", usd: 183.5 }, { f: "2026-12-01", usd: 183.8 }, { f: "2026-12-02", usd: 185.5 }, { f: "2026-12-03", usd: 187.9 } ],
-      "jul-27": [ { f: "2026-10-05", usd: 198.3 }, { f: "2026-10-07", usd: 200.2 }, { f: "2026-10-13", usd: 195 }, { f: "2026-10-14", usd: 194.9 }, { f: "2026-10-16", usd: 193.5 }, { f: "2026-10-20", usd: 191.5 }, { f: "2026-10-22", usd: 190.5 }, { f: "2026-10-23", usd: 190.5 }, { f: "2026-11-05", usd: 186.9 }, { f: "2026-11-11", usd: 188.5 }, { f: "2026-11-16", usd: 189.4 }, { f: "2026-11-18", usd: 186.5 }, { f: "2026-11-20", usd: 187 }, { f: "2026-11-24", usd: 188.1 }, { f: "2026-11-27", usd: 184.9 }, { f: "2026-12-01", usd: 184.6 }, { f: "2026-12-02", usd: 186.9 }, { f: "2026-12-03", usd: 188.7 } ],
-      "sep-27": [ { f: "2026-10-05", usd: 202 }, { f: "2026-10-07", usd: 204.1 }, { f: "2026-10-13", usd: 199 }, { f: "2026-10-14", usd: 199 }, { f: "2026-10-16", usd: 198 }, { f: "2026-10-20", usd: 195.6 }, { f: "2026-10-22", usd: 194.5 }, { f: "2026-10-23", usd: 194.5 }, { f: "2026-11-05", usd: 191.1 }, { f: "2026-11-11", usd: 192.9 }, { f: "2026-11-16", usd: 194 }, { f: "2026-11-18", usd: 191 }, { f: "2026-11-20", usd: 191 }, { f: "2026-11-24", usd: 192.2 }, { f: "2026-11-27", usd: 189 }, { f: "2026-12-01", usd: 188.6 }, { f: "2026-12-02", usd: 191 }, { f: "2026-12-03", usd: 193 } ],
+      "abr-27": [ { f: "2026-10-05", usd: 201.9 }, { f: "2026-10-07", usd: 203.1 }, { f: "2026-10-13", usd: 198 }, { f: "2026-10-14", usd: 198 }, { f: "2026-10-16", usd: 196.4 }, { f: "2026-10-20", usd: 194.5 }, { f: "2026-10-22", usd: 193.4 }, { f: "2026-10-23", usd: 193.2 }, { f: "2026-11-05", usd: 187 }, { f: "2026-11-11", usd: 188.3 }, { f: "2026-11-16", usd: 189.1 }, { f: "2026-11-18", usd: 185.5 }, { f: "2026-11-20", usd: 185.9 }, { f: "2026-11-24", usd: 186.5 }, { f: "2026-11-27", usd: 183.5 }, { f: "2026-12-01", usd: 183.8 }, { f: "2026-12-02", usd: 185.5 }, { f: "2026-12-03", usd: 187.9 }, { f: "2026-12-04", usd: 188.7 } ],
+      "jul-27": [ { f: "2026-10-05", usd: 198.3 }, { f: "2026-10-07", usd: 200.2 }, { f: "2026-10-13", usd: 195 }, { f: "2026-10-14", usd: 194.9 }, { f: "2026-10-16", usd: 193.5 }, { f: "2026-10-20", usd: 191.5 }, { f: "2026-10-22", usd: 190.5 }, { f: "2026-10-23", usd: 190.5 }, { f: "2026-11-05", usd: 186.9 }, { f: "2026-11-11", usd: 188.5 }, { f: "2026-11-16", usd: 189.4 }, { f: "2026-11-18", usd: 186.5 }, { f: "2026-11-20", usd: 187 }, { f: "2026-11-24", usd: 188.1 }, { f: "2026-11-27", usd: 184.9 }, { f: "2026-12-01", usd: 184.6 }, { f: "2026-12-02", usd: 186.9 }, { f: "2026-12-03", usd: 188.7 }, { f: "2026-12-04", usd: 189.6 } ],
+      "sep-27": [ { f: "2026-10-05", usd: 202 }, { f: "2026-10-07", usd: 204.1 }, { f: "2026-10-13", usd: 199 }, { f: "2026-10-14", usd: 199 }, { f: "2026-10-16", usd: 198 }, { f: "2026-10-20", usd: 195.6 }, { f: "2026-10-22", usd: 194.5 }, { f: "2026-10-23", usd: 194.5 }, { f: "2026-11-05", usd: 191.1 }, { f: "2026-11-11", usd: 192.9 }, { f: "2026-11-16", usd: 194 }, { f: "2026-11-18", usd: 191 }, { f: "2026-11-20", usd: 191 }, { f: "2026-11-24", usd: 192.2 }, { f: "2026-11-27", usd: 189 }, { f: "2026-12-01", usd: 188.6 }, { f: "2026-12-02", usd: 191 }, { f: "2026-12-03", usd: 193 }, { f: "2026-12-04", usd: 194 } ],
     },
     evento_proximo: WASDE,
   },
@@ -769,24 +771,23 @@ const MERCADO = {
     anio_anterior_nota: "",
     contado_fuente: "CAC-BCR, pizarra 3-dic-2026",
     futuros: [
-      { posicion: "dic-26", usd: 203.9 }, { posicion: "ene-27", usd: 211.7 }, { posicion: "mar-27", usd: 219 },
-      { posicion: "jul-27", usd: 226.5 }, { posicion: "dic-27", usd: 219.5 },
+      { posicion: "dic-26", usd: 209.6 }, { posicion: "ene-27", usd: 216.3 }, { posicion: "mar-27", usd: 222.9 },
+      { posicion: "jul-27", usd: 230.7 }, { posicion: "dic-27", usd: 222.3 }, { posicion: "ene-28", usd: 225 },
     ],
     ref_nueva: "ene-27",
     forwards: [
-      { posicion: "dic-26", usd: 197 }, { posicion: "ene-27", usd: 208 }, { posicion: "feb-27", usd: 207 },
-      { posicion: "mar-27", usd: 210 },
+      { posicion: "dic-26", usd: 200 }, { posicion: "ene-27", usd: 208 },
     ],
     futuros_hist: {
-      "dic-26": [ { f: "2026-10-05", usd: 226.6 }, { f: "2026-10-07", usd: 226.5 }, { f: "2026-10-08", usd: 227 }, { f: "2026-10-13", usd: 228.2 }, { f: "2026-10-14", usd: 230 }, { f: "2026-10-16", usd: 230.2 }, { f: "2026-10-20", usd: 226 }, { f: "2026-10-22", usd: 217.8 }, { f: "2026-10-23", usd: 216.2 }, { f: "2026-11-05", usd: 209 }, { f: "2026-11-11", usd: 203 }, { f: "2026-11-16", usd: 192 }, { f: "2026-11-18", usd: 195.9 }, { f: "2026-11-20", usd: 196.5 }, { f: "2026-11-24", usd: 195 }, { f: "2026-11-27", usd: 198 }, { f: "2026-12-01", usd: 194.5 }, { f: "2026-12-02", usd: 201.9 }, { f: "2026-12-03", usd: 203.9 } ],
-      "ene-27": [ { f: "2026-10-05", usd: 231.1 }, { f: "2026-10-07", usd: 231.6 }, { f: "2026-10-08", usd: 232 }, { f: "2026-10-13", usd: 233.2 }, { f: "2026-10-14", usd: 235 }, { f: "2026-10-16", usd: 235.1 }, { f: "2026-10-20", usd: 231.5 }, { f: "2026-10-22", usd: 223.2 }, { f: "2026-10-23", usd: 222.8 }, { f: "2026-11-05", usd: 215.5 }, { f: "2026-11-11", usd: 211.5 }, { f: "2026-11-16", usd: 201.3 }, { f: "2026-11-18", usd: 206.1 }, { f: "2026-11-20", usd: 206.5 }, { f: "2026-11-24", usd: 207.5 }, { f: "2026-11-27", usd: 210 }, { f: "2026-12-01", usd: 210.7 }, { f: "2026-12-02", usd: 213.5 }, { f: "2026-12-03", usd: 211.7 } ],
+      "dic-26": [ { f: "2026-10-05", usd: 226.6 }, { f: "2026-10-07", usd: 226.5 }, { f: "2026-10-08", usd: 227 }, { f: "2026-10-13", usd: 228.2 }, { f: "2026-10-14", usd: 230 }, { f: "2026-10-16", usd: 230.2 }, { f: "2026-10-20", usd: 226 }, { f: "2026-10-22", usd: 217.8 }, { f: "2026-10-23", usd: 216.2 }, { f: "2026-11-05", usd: 209 }, { f: "2026-11-11", usd: 203 }, { f: "2026-11-16", usd: 192 }, { f: "2026-11-18", usd: 195.9 }, { f: "2026-11-20", usd: 196.5 }, { f: "2026-11-24", usd: 195 }, { f: "2026-11-27", usd: 198 }, { f: "2026-12-01", usd: 194.5 }, { f: "2026-12-02", usd: 201.9 }, { f: "2026-12-03", usd: 203.9 }, { f: "2026-12-04", usd: 209.6 } ],
+      "ene-27": [ { f: "2026-10-05", usd: 231.1 }, { f: "2026-10-07", usd: 231.6 }, { f: "2026-10-08", usd: 232 }, { f: "2026-10-13", usd: 233.2 }, { f: "2026-10-14", usd: 235 }, { f: "2026-10-16", usd: 235.1 }, { f: "2026-10-20", usd: 231.5 }, { f: "2026-10-22", usd: 223.2 }, { f: "2026-10-23", usd: 222.8 }, { f: "2026-11-05", usd: 215.5 }, { f: "2026-11-11", usd: 211.5 }, { f: "2026-11-16", usd: 201.3 }, { f: "2026-11-18", usd: 206.1 }, { f: "2026-11-20", usd: 206.5 }, { f: "2026-11-24", usd: 207.5 }, { f: "2026-11-27", usd: 210 }, { f: "2026-12-01", usd: 210.7 }, { f: "2026-12-02", usd: 213.5 }, { f: "2026-12-03", usd: 211.7 }, { f: "2026-12-04", usd: 216.3 } ],
     },
     evento_proximo: "",
   },
   girasol: {
     nombre: "Girasol",
     estimativo: true,
-    historico: [ { f: "2026-11-03", usd: 515 }, { f: "2026-11-05", usd: 505 }, { f: "2026-11-12", usd: 490.00 }, { f: "2026-11-13", usd: 488.76 }, { f: "2026-11-16", usd: 486.38 }, { f: "2026-11-17", usd: 480.23 }, { f: "2026-11-18", usd: 480.00 }, { f: "2026-11-19", usd: 480.00 }, { f: "2026-11-20", usd: 480.00 }, { f: "2026-11-24", usd: 480.00 }, { f: "2026-11-25", usd: 480.00 }, { f: "2026-11-26", usd: 470.00 }, { f: "2026-11-27", usd: 465.00 }, { f: "2026-11-30", usd: 455.00 }, { f: "2026-12-01", usd: 450.00 }, { f: "2026-12-02", usd: 450.00 }, { f: "2026-12-03", usd: 449.97 } ],
+    historico: [ { f: "2026-11-03", usd: 515 }, { f: "2026-11-05", usd: 505 }, { f: "2026-11-12", usd: 490.00 }, { f: "2026-11-13", usd: 488.76 }, { f: "2026-11-16", usd: 486.38 }, { f: "2026-11-17", usd: 480.23 }, { f: "2026-11-18", usd: 480.00 }, { f: "2026-11-19", usd: 480.00 }, { f: "2026-11-20", usd: 480.00 }, { f: "2026-11-24", usd: 480.00 }, { f: "2026-11-25", usd: 480.00 }, { f: "2026-11-26", usd: 470.00 }, { f: "2026-11-27", usd: 465.00 }, { f: "2026-11-30", usd: 455.00 }, { f: "2026-12-01", usd: 450.00 }, { f: "2026-12-02", usd: 450.00 }, { f: "2026-12-03", usd: 445.00 } ],
     anio_anterior_usd: null,
     anio_anterior_fecha: null,
     anio_anterior_nota: "",
@@ -794,10 +795,10 @@ const MERCADO = {
     futuros: [],    // A3 tiene contrato de girasol pero casi sin operaciones: sin ajuste útil
     ref_nueva: null,
     forwards: [
-      { posicion: "dic-26", usd: 430 }, { posicion: "ene-27", usd: 440 }, { posicion: "feb-27", usd: 440 },
-      { posicion: "mar-27", usd: 440 }, { posicion: "abr-27", usd: 440 }, { posicion: "may-27", usd: 440 },
+      { posicion: "dic-26", usd: 420 }, { posicion: "ene-27", usd: 430 }, { posicion: "feb-27", usd: 430 },
+      { posicion: "mar-27", usd: 430 }, { posicion: "abr-27", usd: 430 }, { posicion: "may-27", usd: 430 },
     ],
-    forwards_nota: "",
+    forwards_nota: "alto oleico ene–mar: US$ 450/t",
     evento_proximo: "",
   },
 };
@@ -805,13 +806,13 @@ const MERCADO = {
 /* Otros puertos: pizarra de Bahía Blanca y Quequén en US$/t (null = sin cotización),
    según la Bolsa de Cereales y Productos de Bahía Blanca. Puede tener otra fecha que Rosario. */
 const OTROS_PUERTOS = {
-  fecha: "2026-12-02",
-  fuente: "Bolsa de Cereales y Productos de Bahía Blanca, pizarra 2-dic-2026",
+  fecha: "2026-12-03",
+  fuente: "Bolsa de Cereales y Productos de Bahía Blanca, pizarra 3-dic-2026",
   precios: {
     soja:    { bahia: null, quequen: null },
-    maiz:    { bahia: 172,  quequen: 170 },
+    maiz:    { bahia: null, quequen: 175 },
     trigo:   { bahia: 213,  quequen: null },
-    girasol: { bahia: null, quequen: 470 },
+    girasol: { bahia: null, quequen: null },
   },
 };
 const TC_BNA = 1609.00;   // dólar BNA comprador que usa la pizarra CAC del día (para pasar el flete de $ a US$)
@@ -820,9 +821,9 @@ const TC_BNA = 1609.00;   // dólar BNA comprador que usa la pizarra CAC del dí
    www.magyp.gob.ar/mercadosagropecuarios/precios.php) menos retenciones.
    DEX = alícuota de derechos de exportación en % (Decreto 423/2026; revisar cuando cambie). */
 const FOB_OFICIAL = {
-  fecha: "2026-12-03",
-  fuente: "Secretaría de Agricultura, FOB oficial 3-dic-2026",
-  usd: { soja: 490, maiz: 203, trigo: 224, girasol: 575 },
+  fecha: "2026-12-04",
+  fuente: "Secretaría de Agricultura, FOB oficial 4-dic-2026",
+  usd: { soja: 488, maiz: 201, trigo: 226, girasol: 581 },
 };
 const DEX = { soja: 24, maiz: 8.5, trigo: 5.5, girasol: 4.5 };
 
@@ -832,41 +833,50 @@ const DEX = { soja: 24, maiz: 8.5, trigo: 5.5, girasol: 4.5 };
    "Fábrica · lugar" o "Molino · lugar"), calidad ("" si no hay), moneda: "usd" | "ars", precio }.
    Un grano sin ofertas ese día queda []. */
 const COMPRADORES = {
-  fecha: "2026-12-03",
-  fuente: "Bolsa de Comercio de Rosario, boletín diario del 3-dic-2026",
+  fecha: "2026-12-04",
+  fuente: "Bolsa de Comercio de Rosario, boletín diario del 4-dic-2026",
   ofertas: {
     soja: [
-      { entrega: "Disponible", quien: "Fábrica · San Lorenzo", calidad: "", moneda: "ars", precio: 575000 },
-      { entrega: "Contractual", quien: "Fábrica · San Lorenzo", calidad: "sustentable", moneda: "ars", precio: 575000 },
-      { entrega: "Fijaciones", quien: "Fábrica · San Lorenzo", calidad: "", moneda: "ars", precio: 580000 },
-      { entrega: "15-dic a 15-ene", quien: "Fábrica · San Lorenzo", calidad: "", moneda: "ars", precio: 577500 },
-      { entrega: "15-dic a 15-ene", quien: "Fábrica · San Lorenzo", calidad: "", moneda: "usd", precio: 359 },
+      { entrega: "Disponible", quien: "Fábrica · San Lorenzo y Rosario", calidad: "", moneda: "ars", precio: 575000 },
+      { entrega: "Disponible", quien: "Fábrica · San Lorenzo", calidad: "sustentable", moneda: "ars", precio: 575000 },
+      { entrega: "Disponible", quien: "Fábrica · Gral. Lagos", calidad: "con certificación ambiental (EUDR)", moneda: "ars", precio: 575000 },
+      { entrega: "Contractual", quien: "Fábrica · Gral. Lagos", calidad: "con certificación ambiental (EUDR)", moneda: "ars", precio: 575000 },
+      { entrega: "Fijaciones", quien: "Fábrica · San Martín, Timbúes, Gral. Lagos, San Lorenzo y Rosario", calidad: "", moneda: "ars", precio: 575000 },
+      { entrega: "Diciembre 2026 a enero 2027", quien: "Fábrica · Timbúes", calidad: "con certificación ambiental (EUDR)", moneda: "ars", precio: 575000 },
+      { entrega: "Enero 2027", quien: "Fábrica · San Martín", calidad: "con certificación ambiental (EUDR)", moneda: "ars", precio: 575000 },
+      { entrega: "Enero 2027", quien: "Fábrica · San Lorenzo", calidad: "", moneda: "usd", precio: 356 },
     ],
     maiz: [
-      { entrega: "Disponible desde el 10-dic", quien: "Exportación · Punta Alvear", calidad: "grado 2", moneda: "usd", precio: 175 },
-      { entrega: "Contractual", quien: "Exportación · Timbúes y Gral. Lagos", calidad: "grado 2", moneda: "usd", precio: 175 },
+      { entrega: "Diciembre 2026", quien: "Exportación · Punta Alvear", calidad: "grado 2", moneda: "usd", precio: 178 },
+      { entrega: "Enero 2027", quien: "Exportación · Timbúes", calidad: "grado 2", moneda: "usd", precio: 180 },
       { entrega: "Enero y febrero 2027", quien: "Exportación · Punta Alvear", calidad: "grado 2", moneda: "usd", precio: 180 },
-      { entrega: "Marzo y abril 2027", quien: "Exportación · Timbúes y Gral. Lagos", calidad: "grado 2", moneda: "usd", precio: 180 },
-      { entrega: "Mayo 2027", quien: "Exportación · Timbúes y Gral. Lagos", calidad: "grado 2", moneda: "usd", precio: 178 },
-      { entrega: "Junio 2027", quien: "Exportación · Timbúes y Gral. Lagos", calidad: "grado 2", moneda: "usd", precio: 177 },
-      { entrega: "Julio 2027", quien: "Exportación · Timbúes y Gral. Lagos", calidad: "grado 2", moneda: "usd", precio: 175 },
+      { entrega: "Febrero 2027", quien: "Exportación · San Martín y Timbúes", calidad: "grado 2", moneda: "usd", precio: 183 },
+      { entrega: "Marzo y abril 2027", quien: "Exportación · San Martín", calidad: "grado 2", moneda: "usd", precio: 180 },
+      { entrega: "Mayo 2027", quien: "Exportación · San Martín", calidad: "grado 2", moneda: "usd", precio: 178 },
+      { entrega: "Junio 2027", quien: "Exportación · San Martín", calidad: "grado 2", moneda: "usd", precio: 177 },
+      { entrega: "Julio 2027", quien: "Exportación · San Martín", calidad: "grado 2", moneda: "usd", precio: 175 },
     ],
     trigo: [
+      { entrega: "Disponible", quien: "Exportación · San Martín", calidad: "proteína mín. 11%", moneda: "usd", precio: 215 },
+      { entrega: "Disponible", quien: "Exportación · San Martín", calidad: "proteína mín. 10,5%", moneda: "usd", precio: 210 },
+      { entrega: "Disponible desde el 6-dic", quien: "Exportación · San Lorenzo", calidad: "condición cámara", moneda: "usd", precio: 195 },
       { entrega: "Disponible", quien: "Exportación · Timbúes y Gral. Lagos", calidad: "condición cámara", moneda: "usd", precio: 190 },
-      { entrega: "Disponible desde el 5-dic", quien: "Exportación · San Lorenzo", calidad: "condición cámara", moneda: "usd", precio: 195 },
-      { entrega: "Disponible desde el 8-dic", quien: "Exportación · Punta Alvear", calidad: "grado 2, no OGM", moneda: "usd", precio: 197 },
-      { entrega: "Diciembre 2026", quien: "Exportación · Timbúes y Gral. Lagos", calidad: "grado 2, no OGM", moneda: "usd", precio: 190 },
-      { entrega: "Diciembre 2026", quien: "Exportación · San Lorenzo", calidad: "condición cámara", moneda: "usd", precio: 197 },
-      { entrega: "Enero 2027", quien: "Exportación · Punta Alvear", calidad: "grado 2, no OGM", moneda: "usd", precio: 208 },
+      { entrega: "Disponible", quien: "Exportación · Timbúes", calidad: "grado 2", moneda: "usd", precio: 190 },
+      { entrega: "Diciembre 2026", quien: "Exportación · San Lorenzo", calidad: "condición cámara", moneda: "usd", precio: 200 },
+      { entrega: "Diciembre 2026", quien: "Exportación · Punta Alvear", calidad: "grado 2, no OGM", moneda: "usd", precio: 190 },
       { entrega: "Enero 2027", quien: "Exportación · San Lorenzo", calidad: "condición cámara", moneda: "usd", precio: 205 },
-      { entrega: "Febrero 2027", quien: "Exportación · Timbúes y Gral. Lagos", calidad: "grado 2, no OGM", moneda: "usd", precio: 207 },
-      { entrega: "Marzo 2027", quien: "Exportación · Timbúes y Gral. Lagos", calidad: "grado 2, no OGM", moneda: "usd", precio: 210 },
+      { entrega: "Enero 2027", quien: "Exportación · Punta Alvear", calidad: "grado 2, no OGM", moneda: "usd", precio: 208 },
     ],
     girasol: [
-      { entrega: "Diciembre 2026 a febrero 2027", quien: "Fábrica · San Lorenzo", calidad: "", moneda: "usd", precio: 430 },
-      { entrega: "Enero a mayo 2027", quien: "Fábrica · Punta Alvear", calidad: "", moneda: "usd", precio: 440 },
-      { entrega: "15-feb a 15-mar", quien: "Fábrica · San Lorenzo", calidad: "", moneda: "usd", precio: 440 },
-      { entrega: "Marzo a mayo 2027", quien: "Fábrica · San Lorenzo", calidad: "", moneda: "usd", precio: 440 },
+      { entrega: "Contractual", quien: "Fábrica · Gran Rosario", calidad: "alto oleico", moneda: "usd", precio: 450 },
+      { entrega: "Contractual", quien: "Fábrica · Gran Rosario", calidad: "", moneda: "usd", precio: 430 },
+      { entrega: "15-dic a 15-ene", quien: "Fábrica · Timbúes", calidad: "", moneda: "usd", precio: 420 },
+      { entrega: "Diciembre 2026 a febrero 2027", quien: "Fábrica · San Lorenzo", calidad: "", moneda: "usd", precio: 420 },
+      { entrega: "Enero y febrero 2027", quien: "Fábrica · Timbúes", calidad: "", moneda: "usd", precio: 420 },
+      { entrega: "Enero a marzo 2027", quien: "Fábrica · Gran Rosario", calidad: "", moneda: "usd", precio: 430 },
+      { entrega: "Enero a marzo 2027", quien: "Fábrica · Gran Rosario", calidad: "alto oleico", moneda: "usd", precio: 450 },
+      { entrega: "Febrero a mayo 2027", quien: "Fábrica · Punta Alvear", calidad: "", moneda: "usd", precio: 430 },
+      { entrega: "Marzo a mayo 2027", quien: "Fábrica · San Lorenzo", calidad: "", moneda: "usd", precio: 430 },
     ],
   },
 };
@@ -874,21 +884,21 @@ const COMPRADORES = {
 /* Lo que mueve el mercado: resumen semanal de hechos del mundo (máx. 5 líneas cortas).
    Cada línea: bandera, texto de una oración y fuente con fecha. Solo hechos con cifra y fuente. */
 const MUNDO = {
-  fecha: "2026-11-30",
+  fecha: "2026-12-07",
   items: [
-    { pais: "🇨🇳", texto: "China volvió a comprar soja de EE.UU.: el USDA informó una venta nueva de 132.000 t para entregar en la campaña 2026/27.", fuente: "USDA vía Agrositio, 26-nov" },
-    { pais: "🇧🇷", texto: "Brasil lleva sembrado el 75% de sus 49,3 Mha de soja y apunta a 181,6 Mt, mientras su trigo cae a 5,3 Mt, un 33% menos que el año pasado.", fuente: "Conab vía Infocampo, 24-nov" },
-    { pais: "🇦🇷", texto: "La siembra sigue adelantada: soja 39,7% de 17 Mha (3 puntos sobre el promedio), maíz 52,7% de 8,4 Mha y girasol 94,7% de 3,1 Mha, con rindes de 17 a 20 qq/ha en el girasol del NEA.", fuente: "Bolsa de Cereales de Bs. As. vía Agrositio, 26-nov" },
-    { pais: "🇦🇷", texto: "Trigo: va cosechado el 24,9% con 29,1 qq/ha de promedio y lotes de 30 a 60 qq/ha en el centro; la Secretaría de Agricultura estima la cosecha en 24,7 Mt, la segunda más grande de la historia.", fuente: "Bolsa de Cereales de Bs. As. vía Agrositio, 26-nov; SAGyP vía Infocampo, 23-nov" },
-    { pais: "🇦🇷", texto: "Noviembre cierra seco y caluroso: en gran parte de Buenos Aires, La Pampa, Entre Ríos y el este de Santa Fe llovió hasta 50% menos de lo normal y la humedad del suelo viene bajando.", fuente: "CCA vía Agrositio, 26-nov" },
+    { pais: "🇨🇳", texto: "China sigue cargando soja de EE.UU.: el USDA anotó otras 540.000 t y ya tiene cubierto el 88% de las 25 Mt que prometió para la 2026/27.", fuente: "USDA vía Agrositio, 1-dic; BCR vía Agrositio, 4-dic" },
+    { pais: "🇧🇷", texto: "Brasil despachó 7,92 Mt de maíz en noviembre, su mejor mes desde septiembre de 2023, y con apenas 4,76 Mt de trigo propio podría tener que importar hasta 10,7 Mt.", fuente: "ANEC y BCR vía Agrositio, 4-dic" },
+    { pais: "🇦🇷", texto: "La gruesa avanza (soja 48,6% de 17 Mha, maíz 57,4% de 8,4 Mha, girasol 97,2% de 3,1 Mha), pero tras un noviembre con 10% a 60% menos lluvia el 90% de los suelos de la región núcleo tiene reservas regulares a escasas.", fuente: "Bolsa de Cereales de Bs. As. y BCR vía Agrositio, 3-dic" },
+    { pais: "🇦🇷", texto: "Trigo: va levantado el 37,9% con 33 qq/ha de promedio y la producción se corrigió para arriba a 25 Mt, 1,6 Mt más que el cálculo anterior.", fuente: "Bolsa de Cereales de Bs. As. vía Agrositio, 3-dic, e Infocampo, 5-dic" },
+    { pais: "🇦🇷", texto: "La exportación de trigo anotó 4,57 Mt en noviembre, récord para ese mes en ocho campañas, y el FOB del 11,5% de proteína pasó de US$ 232 a US$ 245/t.", fuente: "BCR vía Agrositio, 4-dic" },
   ],
   /* Lectura de esas noticias para cada cultivo (la usa el motor cuando la mercadería
      está en el campo). dir: "bajista" | "alcista" | "neutral". porque: una oración corta. */
   sesgo: {
-    soja:  { dir: "neutral", porque: "China volvió a comprar soja americana y noviembre cerró seco en la zona núcleo, pero Brasil va por 181,6 Mt y la siembra argentina sigue adelantada" },
-    maiz:  { dir: "neutral", porque: "la siembra argentina va adelantada, pero noviembre cerró con hasta 50% menos de lluvia y calor en buena parte de la región pampeana" },
-    trigo: { dir: "bajista", porque: "la cosecha argentina viene grande (24,7 Mt según la Secretaría de Agricultura) y con buenos rindes en el centro, aunque Brasil cosecha un tercio menos" },
-    girasol: { dir: "bajista", porque: "la siembra ya cubre el 94,7% de un área de 3,1 Mha y en el NEA empieza a cosecharse con 17 a 20 qq/ha" },
+    soja:  { dir: "neutral", porque: "China ya cubrió el 88% de lo que prometió comprarle a EE.UU. y la siembra argentina avanza bien, aunque el 90% de los suelos de la región núcleo quedó con poca agua" },
+    maiz:  { dir: "neutral", porque: "Brasil embarcó 7,92 Mt en noviembre, su mejor mes en más de dos años, pero el 90% de los suelos de la región núcleo quedó con poca agua" },
+    trigo: { dir: "neutral", porque: "la cosecha argentina sube a 25 Mt, pero la exportación compró un récord de 4,57 Mt en noviembre y el FOB subió a US$ 245/t" },
+    girasol: { dir: "neutral", porque: "ya está sembrado el 97,2% de 3,1 Mha y arranca la cosecha del NEA, pero solo el 58,8% de los lotes está bueno a excelente" },
   },
 };
 
