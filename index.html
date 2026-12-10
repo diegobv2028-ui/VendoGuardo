@@ -701,13 +701,13 @@
    FieldView). No encontré fechas por zona en fuentes públicas: la app le
    pregunta al productor cuándo espera cosechar.
    Forwards = ofertas abiertas del mercado físico de Rosario (BCR)
-   del 4-dic-2026. Girasol: pizarra ESTIMATIVA (E) y el futuro de A3 casi sin
+   del 9-dic-2026. Girasol: pizarra ESTIMATIVA (E) y el futuro de A3 casi sin
    operaciones: la referencia de cosecha nueva es el forward.
    ===================================================================== */
-const ACTUALIZADO = "9 de diciembre de 2026 — contado: pizarra CAC-BCR del 4-dic, la última publicada (el 7 y 8-dic no hubo mercado); futuros: A3 Mercados (Matba-Rofex), cierre del 4-dic (sin rueda posterior); forwards: mercado físico de Rosario (BCR) del 4-dic; quién compra: boletín BCR del 4-dic; FOB oficial del 8-dic; Bahía Blanca y Quequén: pizarra del 3-dic.";
+const ACTUALIZADO = "10 de diciembre de 2026 — contado: pizarra CAC-BCR del 4-dic, la última publicada (la del 9-dic todavía no figura); futuros: A3 Mercados (Matba-Rofex), cierre del 4-dic (futuros sin dato nuevo); forwards: mercado físico de Rosario (BCR) del 9-dic; quién compra: boletín BCR del 4-dic (sin dato nuevo); FOB oficial del 9-dic; Bahía Blanca y Quequén: pizarra del 4-dic.";
 const FECHA_DATOS = "2026-12-04";   // fecha de la pizarra (mes de referencia del calendario)
 const FUENTE_FUTUROS = "A3, cierre 4-dic-2026";
-const FUENTE_FORWARDS = "BCR, mercado físico de Rosario, 4-dic-2026";
+const FUENTE_FORWARDS = "BCR, mercado físico de Rosario, 9-dic-2026";
 const MAX_MESES = 12;               // no se muestran futuros a más de 12 meses
 
 const WASDE = "El USDA publica el informe WASDE todos los meses, alrededor del día 10, y puede mover el precio.";
@@ -728,8 +728,8 @@ const MERCADO = {
     ],
     ref_nueva: "may-27",
     forwards: [
-      { posicion: "ene-27", usd: 356 },
-    ],   // 4-dic: en US$ solo enero; en pesos: disponible, contractual, fijaciones, dic/ene y enero $575.000
+      { posicion: "ene-27", usd: 355 },
+    ],   // 9-dic: en US$ solo enero; en pesos: descarga inmediata y fijaciones $575.000
     futuros_hist: {
       "may-27": [ { f: "2026-10-05", usd: 356.8 }, { f: "2026-10-07", usd: 359.2 }, { f: "2026-10-08", usd: 358.8 }, { f: "2026-10-13", usd: 358.8 }, { f: "2026-10-14", usd: 358.1 }, { f: "2026-10-16", usd: 355 }, { f: "2026-10-20", usd: 353.3 }, { f: "2026-10-22", usd: 353.8 }, { f: "2026-10-23", usd: 355.8 }, { f: "2026-11-05", usd: 339 }, { f: "2026-11-11", usd: 345.5 }, { f: "2026-11-16", usd: 344.7 }, { f: "2026-11-18", usd: 340.5 }, { f: "2026-11-20", usd: 342.5 }, { f: "2026-11-24", usd: 343.8 }, { f: "2026-11-27", usd: 346.9 }, { f: "2026-12-01", usd: 346 }, { f: "2026-12-02", usd: 347 }, { f: "2026-12-03", usd: 346 }, { f: "2026-12-04", usd: 344 } ],
       "jul-27": [ { f: "2026-10-05", usd: 363.4 }, { f: "2026-10-07", usd: 366.3 }, { f: "2026-10-08", usd: 366.2 }, { f: "2026-10-13", usd: 366.5 }, { f: "2026-10-14", usd: 366 }, { f: "2026-10-16", usd: 362.5 }, { f: "2026-10-20", usd: 360.6 }, { f: "2026-10-22", usd: 361.3 }, { f: "2026-10-23", usd: 363.5 }, { f: "2026-11-05", usd: 348.7 }, { f: "2026-11-11", usd: 355 }, { f: "2026-11-16", usd: 354.4 }, { f: "2026-11-18", usd: 350.5 }, { f: "2026-11-20", usd: 352.5 }, { f: "2026-11-24", usd: 353.5 }, { f: "2026-11-27", usd: 356.9 }, { f: "2026-12-01", usd: 356.5 }, { f: "2026-12-02", usd: 356.6 }, { f: "2026-12-03", usd: 355.8 }, { f: "2026-12-04", usd: 353.3 } ],
@@ -751,9 +751,9 @@ const MERCADO = {
     ],
     ref_nueva: "abr-27",
     forwards: [
-      { posicion: "dic-26", usd: 178 }, { posicion: "ene-27", usd: 180 }, { posicion: "feb-27", usd: 183 },
-      { posicion: "mar-27", usd: 180 }, { posicion: "abr-27", usd: 180 }, { posicion: "may-27", usd: 178 },
-      { posicion: "jun-27", usd: 177 }, { posicion: "jul-27", usd: 175 },
+      { posicion: "dic-26", usd: 177 }, { posicion: "ene-27", usd: 180 }, { posicion: "feb-27", usd: 185 },
+      { posicion: "mar-27", usd: 181 }, { posicion: "abr-27", usd: 181 }, { posicion: "may-27", usd: 180 },
+      { posicion: "jun-27", usd: 178 }, { posicion: "jul-27", usd: 175 },
     ],
     futuros_hist: {
       "abr-27": [ { f: "2026-10-05", usd: 201.9 }, { f: "2026-10-07", usd: 203.1 }, { f: "2026-10-13", usd: 198 }, { f: "2026-10-14", usd: 198 }, { f: "2026-10-16", usd: 196.4 }, { f: "2026-10-20", usd: 194.5 }, { f: "2026-10-22", usd: 193.4 }, { f: "2026-10-23", usd: 193.2 }, { f: "2026-11-05", usd: 187 }, { f: "2026-11-11", usd: 188.3 }, { f: "2026-11-16", usd: 189.1 }, { f: "2026-11-18", usd: 185.5 }, { f: "2026-11-20", usd: 185.9 }, { f: "2026-11-24", usd: 186.5 }, { f: "2026-11-27", usd: 183.5 }, { f: "2026-12-01", usd: 183.8 }, { f: "2026-12-02", usd: 185.5 }, { f: "2026-12-03", usd: 187.9 }, { f: "2026-12-04", usd: 188.7 } ],
@@ -776,7 +776,7 @@ const MERCADO = {
     ],
     ref_nueva: "ene-27",
     forwards: [
-      { posicion: "dic-26", usd: 200 }, { posicion: "ene-27", usd: 208 },
+      { posicion: "ene-27", usd: 205 },
     ],
     futuros_hist: {
       "dic-26": [ { f: "2026-10-05", usd: 226.6 }, { f: "2026-10-07", usd: 226.5 }, { f: "2026-10-08", usd: 227 }, { f: "2026-10-13", usd: 228.2 }, { f: "2026-10-14", usd: 230 }, { f: "2026-10-16", usd: 230.2 }, { f: "2026-10-20", usd: 226 }, { f: "2026-10-22", usd: 217.8 }, { f: "2026-10-23", usd: 216.2 }, { f: "2026-11-05", usd: 209 }, { f: "2026-11-11", usd: 203 }, { f: "2026-11-16", usd: 192 }, { f: "2026-11-18", usd: 195.9 }, { f: "2026-11-20", usd: 196.5 }, { f: "2026-11-24", usd: 195 }, { f: "2026-11-27", usd: 198 }, { f: "2026-12-01", usd: 194.5 }, { f: "2026-12-02", usd: 201.9 }, { f: "2026-12-03", usd: 203.9 }, { f: "2026-12-04", usd: 209.6 } ],
@@ -795,10 +795,10 @@ const MERCADO = {
     futuros: [],    // A3 tiene contrato de girasol pero casi sin operaciones: sin ajuste útil
     ref_nueva: null,
     forwards: [
-      { posicion: "dic-26", usd: 420 }, { posicion: "ene-27", usd: 430 }, { posicion: "feb-27", usd: 430 },
-      { posicion: "mar-27", usd: 430 }, { posicion: "abr-27", usd: 430 }, { posicion: "may-27", usd: 430 },
+      { posicion: "dic-26", usd: 400 }, { posicion: "ene-27", usd: 400 }, { posicion: "feb-27", usd: 400 },
+      { posicion: "mar-27", usd: 405 }, { posicion: "abr-27", usd: 405 }, { posicion: "may-27", usd: 405 },
     ],
-    forwards_nota: "alto oleico ene–mar: US$ 450/t",
+    forwards_nota: "alto oleico contractual y enero: US$ 420/t; alto oleico 15-feb a 15-mar y marzo: US$ 425/t",
     evento_proximo: "",
   },
 };
@@ -806,11 +806,11 @@ const MERCADO = {
 /* Otros puertos: pizarra de Bahía Blanca y Quequén en US$/t (null = sin cotización),
    según la Bolsa de Cereales y Productos de Bahía Blanca. Puede tener otra fecha que Rosario. */
 const OTROS_PUERTOS = {
-  fecha: "2026-12-03",
-  fuente: "Bolsa de Cereales y Productos de Bahía Blanca, pizarra 3-dic-2026",
+  fecha: "2026-12-04",
+  fuente: "Bolsa de Cereales y Productos de Bahía Blanca, pizarra 4-dic-2026",
   precios: {
     soja:    { bahia: null, quequen: null },
-    maiz:    { bahia: null, quequen: 175 },
+    maiz:    { bahia: 172,  quequen: 175 },
     trigo:   { bahia: 213,  quequen: null },
     girasol: { bahia: null, quequen: null },
   },
@@ -821,9 +821,9 @@ const TC_BNA = 1612.00;   // dólar BNA comprador que usa la pizarra CAC del dí
    www.magyp.gob.ar/mercadosagropecuarios/precios.php) menos retenciones.
    DEX = alícuota de derechos de exportación en % (Decreto 423/2026; revisar cuando cambie). */
 const FOB_OFICIAL = {
-  fecha: "2026-12-08",
-  fuente: "Secretaría de Agricultura, FOB oficial 8-dic-2026",
-  usd: { soja: 486, maiz: 208, trigo: 229, girasol: 581 },
+  fecha: "2026-12-09",
+  fuente: "Secretaría de Agricultura, FOB oficial 9-dic-2026",
+  usd: { soja: 492, maiz: 203, trigo: 229, girasol: 581 },
 };
 const DEX = { soja: 24, maiz: 8.5, trigo: 5.5, girasol: 4.5 };
 
