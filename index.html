@@ -694,8 +694,8 @@
       mercado local). Solo posiciones con precio en dólares; si un cultivo no tiene
       ofertas abiertas, dejar forwards: []. Actualizar FUENTE_FORWARDS.
    Fuentes: contado = Cámara Arbitral de Cereales (BCR),
-   www.cac.bcr.com.ar/es/precios-de-pizarra — pizarra del 15-dic-2026
-   (TC BNA comprador $1.616,00).
+   www.cac.bcr.com.ar/es/precios-de-pizarra — pizarra del 17-dic-2026
+   (TC BNA comprador $1.610,00).
    Futuros = A3 Mercados (Matba-Rofex), precios de ajuste del cierre del 16-dic-2026.
    Calendario: rangos GENERALES para Argentina (AgroSpray, Infoagro, Climate
    FieldView). No encontré fechas por zona en fuentes públicas: la app le
@@ -704,8 +704,8 @@
    del 16-dic-2026. Girasol: pizarra ESTIMATIVA (E) y el futuro de A3 casi sin
    operaciones: la referencia de cosecha nueva es el forward.
    ===================================================================== */
-const ACTUALIZADO = "17 de diciembre de 2026 — contado: pizarra CAC-BCR del 15-dic (la del 16-dic todavía no se publicó); girasol con valor estimativo; futuros: A3 Mercados (Matba-Rofex), cierre del 16-dic; forwards: mercado físico de Rosario (BCR) del 16-dic; quién compra: boletín BCR del 16-dic; FOB oficial del 16-dic; Bahía Blanca y Quequén: pizarra del 14-dic.";
-const FECHA_DATOS = "2026-12-15";   // fecha de la pizarra (mes de referencia del calendario)
+const ACTUALIZADO = "18 de diciembre de 2026 — contado: pizarra CAC-BCR del 17-dic; girasol con valor estimativo; futuros: A3 Mercados (Matba-Rofex), cierre del 16-dic (el del 17-dic todavía no se publicó: futuros sin dato nuevo); forwards: mercado físico de Rosario (BCR) del 16-dic (forwards sin dato nuevo); quién compra: boletín BCR del 16-dic; FOB oficial del 17-dic; Bahía Blanca y Quequén: pizarra del 16-dic.";
+const FECHA_DATOS = "2026-12-17";   // fecha de la pizarra (mes de referencia del calendario)
 const FUENTE_FUTUROS = "A3, cierre 16-dic-2026";
 const FUENTE_FORWARDS = "BCR, mercado físico de Rosario, 16-dic-2026";
 const MAX_MESES = 12;               // no se muestran futuros a más de 12 meses
@@ -716,11 +716,11 @@ const MERCADO = {
   soja: {
     nombre: "Soja",
     estimativo: false,
-    historico: [ { f: "2026-11-16", usd: 353.44 }, { f: "2026-11-17", usd: 356.45 }, { f: "2026-11-18", usd: 354.72 }, { f: "2026-11-19", usd: 353.47 }, { f: "2026-11-20", usd: 356.46 }, { f: "2026-11-24", usd: 359.85 }, { f: "2026-11-25", usd: 360.31 }, { f: "2026-11-26", usd: 357.93 }, { f: "2026-11-27", usd: 360.28 }, { f: "2026-11-30", usd: 356.03 }, { f: "2026-12-01", usd: 360.70 }, { f: "2026-12-02", usd: 358.03 }, { f: "2026-12-03", usd: 357.36 }, { f: "2026-12-04", usd: 356.70 }, { f: "2026-12-09", usd: 355.82 }, { f: "2026-12-10", usd: 352.07 }, { f: "2026-12-11", usd: 351.85 }, { f: "2026-12-14", usd: 348.77 }, { f: "2026-12-15", usd: 346.53 } ],
-    anio_anterior_usd: 345.53,
-    anio_anterior_fecha: "2025-12-15",
+    historico: [ { f: "2026-11-17", usd: 356.45 }, { f: "2026-11-18", usd: 354.72 }, { f: "2026-11-19", usd: 353.47 }, { f: "2026-11-20", usd: 356.46 }, { f: "2026-11-24", usd: 359.85 }, { f: "2026-11-25", usd: 360.31 }, { f: "2026-11-26", usd: 357.93 }, { f: "2026-11-27", usd: 360.28 }, { f: "2026-11-30", usd: 356.03 }, { f: "2026-12-01", usd: 360.70 }, { f: "2026-12-02", usd: 358.03 }, { f: "2026-12-03", usd: 357.36 }, { f: "2026-12-04", usd: 356.70 }, { f: "2026-12-09", usd: 355.82 }, { f: "2026-12-10", usd: 352.07 }, { f: "2026-12-11", usd: 351.85 }, { f: "2026-12-14", usd: 348.77 }, { f: "2026-12-15", usd: 346.53 }, { f: "2026-12-16", usd: 344.93 }, { f: "2026-12-17", usd: 347.83 } ],
+    anio_anterior_usd: 338.26,
+    anio_anterior_fecha: "2025-12-17",
     anio_anterior_nota: "",
-    contado_fuente: "CAC-BCR, pizarra 15-dic-2026",
+    contado_fuente: "CAC-BCR, pizarra 17-dic-2026",
     futuros: [
       { posicion: "dic-26", usd: 344.5 }, { posicion: "ene-27", usd: 345.5 }, { posicion: "abr-27", usd: 328 }, { posicion: "may-27", usd: 331.7 }, { posicion: "jul-27", usd: 340.8 }, { posicion: "sep-27", usd: 345.5 }, { posicion: "nov-27", usd: 351.2 }
     ],
@@ -735,11 +735,11 @@ const MERCADO = {
   maiz: {
     nombre: "Maíz",
     estimativo: false,
-    historico: [ { f: "2026-11-16", usd: 176.01 }, { f: "2026-11-17", usd: 174.01 }, { f: "2026-11-18", usd: 174.78 }, { f: "2026-11-19", usd: 174.81 }, { f: "2026-11-20", usd: 172.00 }, { f: "2026-11-24", usd: 172.00 }, { f: "2026-11-25", usd: 169.91 }, { f: "2026-11-26", usd: 170.00 }, { f: "2026-11-27", usd: 170.00 }, { f: "2026-11-30", usd: 170.02 }, { f: "2026-12-01", usd: 172.01 }, { f: "2026-12-02", usd: 176.00 }, { f: "2026-12-03", usd: 178.99 }, { f: "2026-12-04", usd: 179.90 }, { f: "2026-12-09", usd: 180.00 }, { f: "2026-12-10", usd: 180.36 }, { f: "2026-12-11", usd: 180.00 }, { f: "2026-12-14", usd: 180.25 }, { f: "2026-12-15", usd: 180.51 } ],
-    anio_anterior_usd: 191.62,
-    anio_anterior_fecha: "2025-12-15",
+    historico: [ { f: "2026-11-17", usd: 174.01 }, { f: "2026-11-18", usd: 174.78 }, { f: "2026-11-19", usd: 174.81 }, { f: "2026-11-20", usd: 172.00 }, { f: "2026-11-24", usd: 172.00 }, { f: "2026-11-25", usd: 169.91 }, { f: "2026-11-26", usd: 170.00 }, { f: "2026-11-27", usd: 170.00 }, { f: "2026-11-30", usd: 170.02 }, { f: "2026-12-01", usd: 172.01 }, { f: "2026-12-02", usd: 176.00 }, { f: "2026-12-03", usd: 178.99 }, { f: "2026-12-04", usd: 179.90 }, { f: "2026-12-09", usd: 180.00 }, { f: "2026-12-10", usd: 180.36 }, { f: "2026-12-11", usd: 180.00 }, { f: "2026-12-14", usd: 180.25 }, { f: "2026-12-15", usd: 180.51 }, { f: "2026-12-16", usd: 180.24 }, { f: "2026-12-17", usd: 180.00 } ],
+    anio_anterior_usd: 189.14,
+    anio_anterior_fecha: "2025-12-17",
     anio_anterior_nota: "",
-    contado_fuente: "CAC-BCR, pizarra 15-dic-2026",
+    contado_fuente: "CAC-BCR, pizarra 17-dic-2026",
     futuros: [
       { posicion: "dic-26", usd: 182.5 }, { posicion: "ene-27", usd: 183 }, { posicion: "feb-27", usd: 181 }, { posicion: "mar-27", usd: 181.5 }, { posicion: "abr-27", usd: 182.9 }, { posicion: "jul-27", usd: 184.3 }, { posicion: "sep-27", usd: 188.6 }, { posicion: "dic-27", usd: 191.3 }
     ],
@@ -757,11 +757,11 @@ const MERCADO = {
   trigo: {
     nombre: "Trigo",
     estimativo: false,
-    historico: [ { f: "2026-11-16", usd: 185.00 }, { f: "2026-11-17", usd: 185.00 }, { f: "2026-11-18", usd: 185.00 }, { f: "2026-11-19", usd: 189.00 }, { f: "2026-11-20", usd: 190.00 }, { f: "2026-11-24", usd: 185.00 }, { f: "2026-11-25", usd: 189.97 }, { f: "2026-11-26", usd: 186.50 }, { f: "2026-11-27", usd: 184.84 }, { f: "2026-11-30", usd: 182.00 }, { f: "2026-12-01", usd: 186.01 }, { f: "2026-12-02", usd: 195.00 }, { f: "2026-12-03", usd: 198.01 }, { f: "2026-12-04", usd: 200.00 }, { f: "2026-12-09", usd: 202.00 }, { f: "2026-12-10", usd: 205.00 }, { f: "2026-12-11", usd: 207.90 }, { f: "2026-12-14", usd: 210.00 }, { f: "2026-12-15", usd: 210.00 } ],
-    anio_anterior_usd: 169.46,
-    anio_anterior_fecha: "2025-12-15",
+    historico: [ { f: "2026-11-17", usd: 185.00 }, { f: "2026-11-18", usd: 185.00 }, { f: "2026-11-19", usd: 189.00 }, { f: "2026-11-20", usd: 190.00 }, { f: "2026-11-24", usd: 185.00 }, { f: "2026-11-25", usd: 189.97 }, { f: "2026-11-26", usd: 186.50 }, { f: "2026-11-27", usd: 184.84 }, { f: "2026-11-30", usd: 182.00 }, { f: "2026-12-01", usd: 186.01 }, { f: "2026-12-02", usd: 195.00 }, { f: "2026-12-03", usd: 198.01 }, { f: "2026-12-04", usd: 200.00 }, { f: "2026-12-09", usd: 202.00 }, { f: "2026-12-10", usd: 205.00 }, { f: "2026-12-11", usd: 207.90 }, { f: "2026-12-14", usd: 210.00 }, { f: "2026-12-15", usd: 210.00 }, { f: "2026-12-16", usd: 205.10 }, { f: "2026-12-17", usd: 200.00 } ],
+    anio_anterior_usd: 172.24,
+    anio_anterior_fecha: "2025-12-17",
     anio_anterior_nota: "",
-    contado_fuente: "CAC-BCR, pizarra 15-dic-2026",
+    contado_fuente: "CAC-BCR, pizarra 17-dic-2026",
     futuros: [
       { posicion: "dic-26", usd: 207.1 }, { posicion: "ene-27", usd: 209.2 }, { posicion: "mar-27", usd: 214.6 }, { posicion: "jul-27", usd: 222.2 }, { posicion: "dic-27", usd: 216.8 }, { posicion: "ene-28", usd: 220 }
     ],
@@ -778,11 +778,11 @@ const MERCADO = {
   girasol: {
     nombre: "Girasol",
     estimativo: true,
-    historico: [ { f: "2026-11-16", usd: 486.38 }, { f: "2026-11-17", usd: 480.23 }, { f: "2026-11-18", usd: 480.00 }, { f: "2026-11-19", usd: 480.00 }, { f: "2026-11-20", usd: 480.00 }, { f: "2026-11-24", usd: 480.00 }, { f: "2026-11-25", usd: 480.00 }, { f: "2026-11-26", usd: 470.00 }, { f: "2026-11-27", usd: 465.00 }, { f: "2026-11-30", usd: 455.00 }, { f: "2026-12-01", usd: 450.00 }, { f: "2026-12-02", usd: 450.00 }, { f: "2026-12-03", usd: 445.00 }, { f: "2026-12-04", usd: 430.00 }, { f: "2026-12-09", usd: 400.00 }, { f: "2026-12-10", usd: 400.00 }, { f: "2026-12-11", usd: 398.15 }, { f: "2026-12-14", usd: 385.00 }, { f: "2026-12-15", usd: 385.00 } ],
+    historico: [ { f: "2026-11-17", usd: 480.23 }, { f: "2026-11-18", usd: 480.00 }, { f: "2026-11-19", usd: 480.00 }, { f: "2026-11-20", usd: 480.00 }, { f: "2026-11-24", usd: 480.00 }, { f: "2026-11-25", usd: 480.00 }, { f: "2026-11-26", usd: 470.00 }, { f: "2026-11-27", usd: 465.00 }, { f: "2026-11-30", usd: 455.00 }, { f: "2026-12-01", usd: 450.00 }, { f: "2026-12-02", usd: 450.00 }, { f: "2026-12-03", usd: 445.00 }, { f: "2026-12-04", usd: 430.00 }, { f: "2026-12-09", usd: 400.00 }, { f: "2026-12-10", usd: 400.00 }, { f: "2026-12-11", usd: 398.15 }, { f: "2026-12-14", usd: 385.00 }, { f: "2026-12-15", usd: 385.00 }, { f: "2026-12-16", usd: 385.00 }, { f: "2026-12-17", usd: 385.00 } ],
     anio_anterior_usd: null,
     anio_anterior_fecha: null,
     anio_anterior_nota: "",
-    contado_fuente: "CAC-BCR, pizarra 15-dic-2026",
+    contado_fuente: "CAC-BCR, pizarra 17-dic-2026",
     futuros: [],    // A3 tiene contrato de girasol pero casi sin operaciones: sin ajuste útil
     ref_nueva: null,
     forwards: [
@@ -796,24 +796,24 @@ const MERCADO = {
 /* Otros puertos: pizarra de Bahía Blanca y Quequén en US$/t (null = sin cotización),
    según la Bolsa de Cereales y Productos de Bahía Blanca. Puede tener otra fecha que Rosario. */
 const OTROS_PUERTOS = {
-  fecha: "2026-12-14",
-  fuente: "Bolsa de Cereales y Productos de Bahía Blanca, pizarra 14-dic-2026",
+  fecha: "2026-12-16",
+  fuente: "Bolsa de Cereales y Productos de Bahía Blanca, pizarra 16-dic-2026",
   precios: {
     soja:    { bahia: null, quequen: null },
     maiz:    { bahia: 180,  quequen: null },
     trigo:   { bahia: 215,  quequen: null },
-    girasol: { bahia: null, quequen: 400 },
+    girasol: { bahia: null, quequen: 370 },
   },
 };
-const TC_BNA = 1616.00;   // dólar BNA comprador que usa la pizarra CAC del día (para pasar el flete de $ a US$)
+const TC_BNA = 1610.00;   // dólar BNA comprador que usa la pizarra CAC del día (para pasar el flete de $ a US$)
 
 /* Capacidad de pago de la exportación: FOB oficial (Secretaría de Agricultura,
    www.magyp.gob.ar/mercadosagropecuarios/precios.php) menos retenciones.
    DEX = alícuota de derechos de exportación en % (Decreto 423/2026; revisar cuando cambie). */
 const FOB_OFICIAL = {
-  fecha: "2026-12-16",
-  fuente: "Secretaría de Agricultura, FOB oficial 16-dic-2026",
-  usd: { soja: 473, maiz: 199, trigo: 230, girasol: 562 },
+  fecha: "2026-12-17",
+  fuente: "Secretaría de Agricultura, FOB oficial 17-dic-2026",
+  usd: { soja: 479, maiz: 201, trigo: 231, girasol: 562 },
 };
 const DEX = { soja: 24, maiz: 8.5, trigo: 5.5, girasol: 4.5 };
 
