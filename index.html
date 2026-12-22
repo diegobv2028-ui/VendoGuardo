@@ -704,7 +704,7 @@
    del 18-dic-2026. Girasol: pizarra ESTIMATIVA (E) y el futuro de A3 casi sin
    operaciones: la referencia de cosecha nueva es el forward.
    ===================================================================== */
-const ACTUALIZADO = "21 de diciembre de 2026 — contado: pizarra CAC-BCR del 18-dic; girasol con valor estimativo; futuros: A3 Mercados (Matba-Rofex), cierre del 18-dic; forwards: mercado físico de Rosario (BCR) del 18-dic; quién compra: boletín BCR del 18-dic; FOB oficial del 18-dic; Bahía Blanca y Quequén: pizarra del 16-dic (sin dato nuevo).";
+const ACTUALIZADO = "21 de diciembre de 2026 — contado: pizarra CAC-BCR del 18-dic; girasol con valor estimativo; futuros: A3 Mercados (Matba-Rofex), cierre del 18-dic; forwards: mercado físico de Rosario (BCR) del 18-dic; quién compra: boletín BCR del 18-dic; FOB oficial del 18-dic; Bahía Blanca y Quequén: pizarra del 17-dic.";
 const FECHA_DATOS = "2026-12-18";   // fecha de la pizarra (mes de referencia del calendario)
 const FUENTE_FUTUROS = "A3, cierre 18-dic-2026";
 const FUENTE_FORWARDS = "BCR, mercado físico de Rosario, 18-dic-2026";
@@ -796,13 +796,13 @@ const MERCADO = {
 /* Otros puertos: pizarra de Bahía Blanca y Quequén en US$/t (null = sin cotización),
    según la Bolsa de Cereales y Productos de Bahía Blanca. Puede tener otra fecha que Rosario. */
 const OTROS_PUERTOS = {
-  fecha: "2026-12-16",
-  fuente: "Bolsa de Cereales y Productos de Bahía Blanca, pizarra 16-dic-2026",
+  fecha: "2026-12-17",
+  fuente: "Bolsa de Cereales y Productos de Bahía Blanca, pizarra 17-dic-2026",
   precios: {
     soja:    { bahia: null, quequen: null },
     maiz:    { bahia: 180,  quequen: null },
-    trigo:   { bahia: 215,  quequen: null },
-    girasol: { bahia: null, quequen: 370 },
+    trigo:   { bahia: 215,  quequen: 210 },
+    girasol: { bahia: null, quequen: null },
   },
 };
 const TC_BNA = 1615.00;   // dólar BNA comprador que usa la pizarra CAC del día (para pasar el flete de $ a US$)
